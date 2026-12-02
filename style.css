@@ -3,20 +3,19 @@
 }
 :root {
   --color-primary: #007bff;
-  --color-secondary: #eeeeee;
-  --color-success: #fdfdfd;
-  --color-warning: #dc3545;
-  --color-info: #0056b3;
+  --color-primary-dark: #0056b3;
+  --color-bg: #eeeeee;
+  --color-danger: #dc3545;
 }
 body {
   font-family: "Vazirmatn", sans-serif;
-  background-color: var(--color-secondary);
+  background-color: var(--color-bg);
   margin: 0;
   padding: 0;
 }
 main h1,
 main h2 {
-  padding: 10px;
+  padding: 20px;
   text-align: center;
 }
 input[type="checkbox"] {
@@ -65,12 +64,12 @@ button {
   width: 100%;
 }
 button:hover {
-  background-color: var(--color-info);
+  background-color: var(--color-primary-dark);
 }
 footer {
   text-align: center;
   padding: 15px;
-  background-color: var(--color-secondary);
+  background-color: var(--color-bg);
   border-top: 1px solid #ccc;
   box-shadow: 0px -2px 4px rgba(0, 0, 0, 0.1);
 }
