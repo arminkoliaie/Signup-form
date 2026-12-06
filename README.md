@@ -2,7 +2,7 @@
 
 A responsive signup and contact form page, built with HTML and CSS.
 
-🔗 **Live demo:** https://arminkoliaie.github.io/signup-form/
+🔗 **Live demo:** https://arminkoliaie.github.io/Signup-form/
 
 ## Features
 - Accessible form with labels linked to inputs
