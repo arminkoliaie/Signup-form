@@ -13,6 +13,9 @@ body {
   margin: 0;
   padding: 0;
 }
+main {
+  padding: 0 16px;
+}
 main h1,
 main h2 {
   padding: 20px;
@@ -44,7 +47,7 @@ select:focus {
 }
 input:user-invalid,
 textarea:user-invalid {
-  border-color: var(--color-warning);
+  border-color: var(--color-danger);
 }
 form {
   max-width: 480px;
@@ -58,6 +61,10 @@ fieldset {
   border: none;
   padding: 0;
   margin: 0 0 20px;
+}
+legend {
+  font-weight: bold;
+  margin-bottom: 10px;
 }
 button {
   background-color: var(--color-primary);
