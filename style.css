@@ -21,9 +21,6 @@ main h2 {
   padding: 20px;
   text-align: center;
 }
-input[type="checkbox"] {
-  width: auto;
-}
 
 input,
 textarea,
@@ -108,4 +105,14 @@ footer {
   flex-direction: row;
   gap: 10px;
   margin-bottom: 15px;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
 }
